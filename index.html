@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick Share — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --text: #16181d;
+      --muted: #5a6270;
+      --border: #e4e7ee;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --surface: #171a21;
+        --text: #eef1f6;
+        --muted: #9aa3b2;
+        --border: #272c38;
+        --accent: #60a5fa;
+        --accent-soft: rgba(96, 165, 250, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 12px;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 20px;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+    p {
+      margin: 0 0 12px;
+      font-size: 15px;
+    }
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+    li {
+      margin: 6px 0;
+      font-size: 15px;
+    }
+    a {
+      color: var(--accent);
+      word-break: break-word;
+    }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      margin-top: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">Quick Share</div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button type="button" data-lang="en" class="active">English</button>
+        <button type="button" data-lang="vi">Tiếng Việt</button>
+        <button type="button" data-lang="zh">中文</button>
+      </div>
+    </div>
+
+    <main class="card">
+      <!-- ENGLISH -->
+      <article id="lang-en" class="lang-section active" lang="en">
+        <h1>Quick Share Privacy Policy</h1>
+        <p class="meta">Effective date: 5 December 2026 &middot; Package: <code>com.tz.monster.quick.share</code></p>
+        <p>This policy explains how the Quick Share app (<code>com.tz.monster.quick.share</code>) handles data. Publisher: Thành Nguyễn. Contact: <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a>.</p>
+
+        <h2>1. Your files and local transfers</h2>
+        <p>Quick Share transfers files directly between devices over your local Wi-Fi network or temporary local Wi-Fi hotspot using an embedded HTTP server on your phone. We operate no cloud server that receives or stores your files, require no account, and never send your shared files or transfer history to the advertising service.</p>
+
+        <h2>2. Permissions the app uses</h2>
+        <ul>
+          <li><strong>Choosing files and scanning QR photos:</strong> handled through the Android system file picker and camera app, only for items you select.</li>
+          <li><strong>Nearby Wi-Fi devices (Android 13+) or Location (Android 12 and earlier):</strong> requested only when you start a local Wi-Fi hotspot for sharing; never used to track your location.</li>
+          <li><strong>Foreground service &amp; notifications:</strong> used while an active file share session is running so transfers do not stop in the background.</li>
+          <li><strong>Internet, Wi-Fi and network state:</strong> used for local network file sharing and for loading ads after consent.</li>
+        </ul>
+
+        <h2>3. Data stored on your device</h2>
+        <p>Your device display name, hotspot name, language, appearance, link expiry, optional local transfer history, ad privacy choices, and any earned ad-free time are stored locally in the app's private storage. Clearing app data or uninstalling the app removes them.</p>
+
+        <h2>4. Advertising (Huawei Petal Ads)</h2>
+        <p>Ads start only after you agree. The app uses the Huawei Ads SDK provided by Huawei Software Technologies Co., Ltd. When enabled, the SDK may collect and process:</p>
+        <ul>
+          <li>Device and advertising identifiers (OAID, ODID, AAID);</li>
+          <li>Device, app (which may include information about installed apps) and network information, IP address, WLAN and sensor data;</li>
+          <li>Ad interactions (views, taps, closes, completed videos);</li>
+          <li>Settings related to personalised ads.</li>
+        </ul>
+        <p>Purposes: displaying ads, measurement and attribution, settlement, fraud prevention and reliable SDK operation. Quick Share turns off location usage for ads. The SDK may start AppGallery or HMS Core, for example when you tap an ad.</p>
+        <p>Huawei processes this data under its own privacy statement:<br />
+          <a href="https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582" target="_blank" rel="noopener noreferrer">https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582</a>
+        </p>
+
+        <h2>5. Your choices</h2>
+        <p>In <strong>Settings &gt; Ad privacy options</strong> you can at any time choose:</p>
+        <ul>
+          <li>Personalised ads;</li>
+          <li>Non-personalised ads (ads are still shown, and the SDK processes only data needed to deliver, measure and protect against fraud).</li>
+        </ul>
+        <p>You can also reset or limit your advertising identifier in Android Settings. Watching a rewarded video for ad-free time is completely voluntary.</p>
+
+        <h2>6. Sharing of data</h2>
+        <p>We do not sell personal data. Data leaves your device only through the Huawei Ads SDK as described in section 4 (when you consent to ads), or directly to recipients on your local network to whom you share a link or QR code.</p>
+
+        <h2>7. Children</h2>
+        <p>The app is not directed at children. If you believe a child's data was collected unlawfully, please contact us.</p>
+
+        <h2>8. Your rights &amp; changes</h2>
+        <p>Depending on your region, you may have rights to access, correct, delete, restrict or object to processing of your data. You control all local data on your device; for advertising data, contact us or Huawei. When this policy changes, we update the effective date and the copy inside the app.</p>
+      </article>
+
+      <!-- VIETNAMESE -->
+      <article id="lang-vi" class="lang-section" lang="vi">
+        <h1>Chính sách quyền riêng tư của Quick Share</h1>
+        <p class="meta">Có hiệu lực từ: 05/12/2026 &middot; Mã gói: <code>com.tz.monster.quick.share</code></p>
+        <p>Chính sách này giải thích cách ứng dụng Quick Share (<code>com.tz.monster.quick.share</code>) xử lý dữ liệu. Đơn vị phát hành: Thành Nguyễn. Liên hệ: <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a>.</p>
+
+        <h2>1. Tệp của bạn và quá trình truyền nội bộ</h2>
+        <p>Quick Share truyền tệp trực tiếp giữa các thiết bị qua mạng Wi-Fi nội bộ hoặc điểm phát sóng (hotspot) cục bộ bằng máy chủ HTTP chạy ngay trên điện thoại của bạn. Chúng tôi không vận hành máy chủ đám mây nhận hay lưu trữ tệp của bạn, không yêu cầu tài khoản và không bao giờ gửi tệp hay lịch sử chia sẻ cho dịch vụ quảng cáo.</p>
+
+        <h2>2. Quyền ứng dụng sử dụng</h2>
+        <ul>
+          <li><strong>Chọn tệp và chụp ảnh mã QR:</strong> thực hiện thông qua trình chọn tệp và ứng dụng máy ảnh của hệ thống, chỉ với những mục bạn tự chọn.</li>
+          <li><strong>Thiết bị Wi-Fi lân cận (Android 13+) hoặc Vị trí (Android 12 trở xuống):</strong> chỉ yêu cầu khi bạn bật chế độ phát Hotspot nội bộ để chia sẻ; không dùng để theo dõi vị trí.</li>
+          <li><strong>Dịch vụ nền trước &amp; thông báo:</strong> duy trì phiên chia sẻ tệp đang hoạt động để không bị ngắt khi chuyển màn hình.</li>
+          <li><strong>Internet, trạng thái mạng và Wi-Fi:</strong> dùng cho kết nối chia sẻ nội bộ và tải quảng cáo sau khi bạn đồng ý.</li>
+        </ul>
+
+        <h2>3. Dữ liệu lưu trên thiết bị</h2>
+        <p>Tên hiển thị thiết bị, tên hotspot, ngôn ngữ, giao diện, thời hạn liên kết, lịch sử truyền tệp (tùy chọn), lựa chọn quyền riêng tư quảng cáo và thời gian tắt quảng cáo nhận được đều lưu cục bộ trong bộ nhớ riêng của ứng dụng và bị xóa khi bạn xóa dữ liệu hoặc gỡ cài đặt ứng dụng.</p>
+
+        <h2>4. Quảng cáo (Huawei Petal Ads)</h2>
+        <p>Quảng cáo chỉ khởi động sau khi bạn đồng ý. Ứng dụng sử dụng Huawei Ads SDK do Huawei Software Technologies Co., Ltd. cung cấp. Khi được bật, SDK có thể thu thập và xử lý:</p>
+        <ul>
+          <li>Mã định danh thiết bị và quảng cáo (OAID, ODID, AAID);</li>
+          <li>Thông tin thiết bị, ứng dụng (có thể bao gồm thông tin ứng dụng đã cài) và mạng, địa chỉ IP, WLAN, dữ liệu cảm biến;</li>
+          <li>Tương tác với quảng cáo (hiển thị, chạm, đóng, xem hết video);</li>
+          <li>Cài đặt liên quan đến quảng cáo cá nhân hóa.</li>
+        </ul>
+        <p>Mục đích: hiển thị quảng cáo, đo lường và ghi nhận kết quả, thanh toán, chống gian lận và đảm bảo SDK vận hành ổn định. Quick Share tắt quyền sử dụng vị trí cho quảng cáo. SDK có thể mở AppGallery hoặc HMS Core khi bạn nhấn vào quảng cáo.</p>
+        <p>Huawei xử lý dữ liệu theo tuyên bố quyền riêng tư riêng của họ tại:<br />
+          <a href="https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582" target="_blank" rel="noopener noreferrer">https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582</a>
+        </p>
+
+        <h2>5. Lựa chọn của bạn</h2>
+        <p>Trong <strong>Cài đặt &gt; Tùy chọn quyền riêng tư quảng cáo</strong>, bất cứ lúc nào bạn cũng có thể chọn:</p>
+        <ul>
+          <li>Quảng cáo cá nhân hóa;</li>
+          <li>Quảng cáo không cá nhân hóa (vẫn hiển thị quảng cáo nhưng không dựa trên hồ sơ cá nhân).</li>
+        </ul>
+        <p>Bạn cũng có thể đặt lại hoặc giới hạn mã định danh quảng cáo trong Cài đặt thiết bị. Việc xem video nhận thưởng để tạm tắt quảng cáo là hoàn toàn tự nguyện.</p>
+
+        <h2>6. Chia sẻ dữ liệu</h2>
+        <p>Chúng tôi không bán dữ liệu cá nhân. Dữ liệu chỉ rời thiết bị thông qua Huawei Ads SDK như mục 4 (khi bạn đồng ý bật quảng cáo), hoặc truyền trực tiếp tới người nhận trong mạng nội bộ mà bạn chủ động chia sẻ liên kết/mã QR.</p>
+
+        <h2>7. Trẻ em</h2>
+        <p>Ứng dụng không hướng tới trẻ em. Nếu bạn cho rằng dữ liệu của trẻ em bị thu thập trái phép, vui lòng liên hệ với chúng tôi.</p>
+
+        <h2>8. Quyền của bạn &amp; thay đổi chính sách</h2>
+        <p>Tùy khu vực sinh sống, bạn có quyền truy cập, chỉnh sửa, xóa, hạn chế hoặc phản đối việc xử lý dữ liệu. Dữ liệu cục bộ trên máy do bạn toàn quyền kiểm soát; với dữ liệu quảng cáo, hãy liên hệ chúng tôi hoặc Huawei. Khi chính sách thay đổi, chúng tôi sẽ cập nhật ngày hiệu lực và nội dung ngay trong ứng dụng.</p>
+      </article>
+
+      <!-- CHINESE -->
+      <article id="lang-zh" class="lang-section" lang="zh-Hans">
+        <h1>Quick Share 隐私政策</h1>
+        <p class="meta">生效日期：2026 年 12 月 5 日 &middot; 应用包名：<code>com.tz.monster.quick.share</code></p>
+        <p>本政策说明 Quick Share 应用（<code>com.tz.monster.quick.share</code>）如何处理数据。发布者：Thành Nguyễn。联系方式：<a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a>。</p>
+
+        <h2>1. 您的文件与本地传输</h2>
+        <p>Quick Share 通过手机内置的本地 HTTP 服务器，在您的局域网 Wi-Fi 或临时本地热点下直接在设备间传输文件。我们不运营任何用于接收或存储您文件的云服务器，不要求注册账号，也绝不会将您分享的文件或传输历史发送给广告服务。</p>
+
+        <h2>2. 应用使用的权限</h2>
+        <ul>
+          <li><strong>选择文件与拍摄二维码：</strong>通过 Android 系统文件选择器和系统相机完成，仅访问您主动选择的项目。</li>
+          <li><strong>附近 Wi-Fi 设备（Android 13+）或位置信息（Android 12 及以下）：</strong>仅在您开启本地 Wi-Fi 热点进行分享时请求，绝不用于追踪您的位置。</li>
+          <li><strong>前台服务与通知：</strong>用于在分享会话进行期间保持传输稳定，防止切到后台时中断。</li>
+          <li><strong>网络、Wi-Fi 及网络状态：</strong>用于本地局域网文件分享，以及在您同意后加载广告。</li>
+        </ul>
+
+        <h2>3. 存储在设备上的数据</h2>
+        <p>您的设备显示名称、热点名称、语言、主题、链接有效期、可选的本地传输历史、广告隐私选择以及已获得的免广告时长均仅保存在应用的本地私有存储中。清除应用数据或卸载应用将一并删除这些数据。</p>
+
+        <h2>4. 广告（华为鲸鸿动能 / Huawei Petal Ads）</h2>
+        <p>广告仅在您同意后启动。本应用集成了由华为软件技术有限公司提供的华为广告 SDK（Huawei Ads SDK）。启用后，SDK 可能会收集并处理以下信息：</p>
+        <ul>
+          <li>设备和广告标识符（OAID、ODID、AAID）；</li>
+          <li>设备、应用（可能包含已安装应用信息）及网络信息、IP 地址、WLAN 和传感器数据；</li>
+          <li>广告互动数据（展示、点击、关闭、视频播放完成）；</li>
+          <li>与个性化广告相关的设置。</li>
+        </ul>
+        <p>用途：展示广告、效果衡量与归因、结算、防作弊及保障 SDK 稳定运行。Quick Share 已关闭广告的位置信息使用。当您点击广告时，SDK 可能会拉起华为应用市场（AppGallery）或 HMS Core。</p>
+        <p>华为依据其独立的隐私声明处理上述数据：<br />
+          <a href="https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582" target="_blank" rel="noopener noreferrer">https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582</a>
+        </p>
+
+        <h2>5. 您的选择</h2>
+        <p>您可随时前往<strong>设置 &gt; 广告隐私选项</strong>进行更改：</p>
+        <ul>
+          <li>个性化广告；</li>
+          <li>非个性化广告（仍会展示广告，但 SDK 仅处理广告投放、衡量与防作弊所需数据）。</li>
+        </ul>
+        <p>您也可以在 Android 系统设置中重置或限制广告标识符。观看激励视频换取免广告时长完全出于自愿。</p>
+
+        <h2>6. 数据共享</h2>
+        <p>我们不出售个人数据。数据仅在您同意广告后通过第 4 条所述的华为广告 SDK 传出设备，或在您主动分享链接/二维码时直接传输给局域网内的接收方。</p>
+
+        <h2>7. 儿童隐私</h2>
+        <p>本应用不面向儿童。如您认为我们无意中收集了儿童数据，请联系我们处理。</p>
+
+        <h2>8. 您的权利与政策更新</h2>
+        <p>根据您所在地区的法律，您可能享有访问、更正、删除、限制或反对处理您数据的权利。本机数据完全由您掌控；涉及广告数据请联系我们或华为。政策变更时，我们将同步更新应用内的生效日期与文本内容。</p>
+      </article>
+    </main>
+
+    <footer>Quick Share &middot; com.tz.monster.quick.share</footer>
+  </div>
+
+  <script>
+    (function () {
+      var supported = ['en', 'vi', 'zh'];
+      var buttons = document.querySelectorAll('.lang-switch button');
+      var sections = {
+        en: document.getElementById('lang-en'),
+        vi: document.getElementById('lang-vi'),
+        zh: document.getElementById('lang-zh')
+      };
+      var titles = {
+        en: 'Quick Share — Privacy Policy',
+        vi: 'Quick Share — Chính sách quyền riêng tư',
+        zh: 'Quick Share — 隐私政策'
+      };
+      function setLang(lang) {
+        if (supported.indexOf(lang) === -1) lang = 'en';
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+        document.title = titles[lang];
+        supported.forEach(function (code) {
+          sections[code].classList.toggle('active', code === lang);
+        });
+        buttons.forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+        });
+      }
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLang(btn.getAttribute('data-lang'));
+        });
+      });
+      var params = new URLSearchParams(window.location.search);
+      var qLang = params.get('lang');
+      if (qLang && supported.indexOf(qLang) !== -1) {
+        setLang(qLang);
+      } else {
+        var nav = (navigator.language || 'en').toLowerCase();
+        if (nav.indexOf('vi') === 0) setLang('vi');
+        else if (nav.indexOf('zh') === 0) setLang('zh');
+        else setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
